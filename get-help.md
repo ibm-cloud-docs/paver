@@ -2,9 +2,9 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-10-27"
+lastupdated: "2026-11-03"
 
-keywords: paver help, paver support, paver feedback, troubleshoot paver, paver issue
+keywords: paver help, paver support, paver feedback, troubleshoot paver, paver issue, live agent
 
 subcollection: paver
 
@@ -18,7 +18,7 @@ subcollection: paver
 If you experience an issue or have questions when using {{site.data.keyword.paver_full}}, start by asking {{site.data.keyword.paver}} directly in a chat session. {{site.data.keyword.paver}} can help diagnose and resolve many common issues.
 {: shortdesc}
 
-If you still can't resolve the problem, you can request help without ever leaving the conversation. You can ask {{site.data.keyword.paver}} to open a support case for you, with details from your conversation already included. You can also submit feedback directly from a chat session to help improve the Paver experience.
+If you still can't resolve the problem, you can request help without ever leaving the conversation. Depending on your type of issue and support plan, you can request to chat with a live support engineer or ask {{site.data.keyword.paver}} to open a support case for you, with details from your conversation already included. You can also submit feedback directly from a chat session to help improve the {{site.data.keyword.paver}} experience.
 
 ## Ask {{site.data.keyword.paver}} for help
 {: #paver-chat}
@@ -49,6 +49,16 @@ The fastest way to get help is to ask {{site.data.keyword.paver}} directly. {{si
    ```
    {: pre}
 
+
+## Requesting a chat with a live support engineer
+{: #paver-live-agent}
+
+Depending on your type of issue and [support plan](/docs/support?topic=support-support-plans), you can ask {{site.data.keyword.paver}} to connect you with a live support engineer directly within your chat session.
+
+To request a live agent from the conversation, use natural language. For example:
+
+- `I want to chat with a support agent`
+- `Connect me to a live agent`
 
 ## Opening a support case
 {: #paver-support-case}
