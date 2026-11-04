@@ -2,9 +2,9 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-29"
+lastupdated: "2026-11-04"
 
-keywords: paver plans, paver pricing, paver free plan, paver professional plan, paver credits, paver tiers
+keywords: paver plans, paver pricing, paver free plan, paver professional plan, paver credits, paver tiers, paver support mode
 
 subcollection: paver
 
@@ -18,24 +18,28 @@ subcollection: paver
 {{site.data.keyword.paver_full}} has a Free and Professional plan. Each plan includes a monthly credit allocation for running operations with {{site.data.keyword.paver}}. Credits are used as you work with {{site.data.keyword.paver}}, and when credits are exhausted, the behavior depends on your plan.
 {: shortdesc}
 
+For more information about how credits are measured, see [Understanding credits for {{site.data.keyword.paver}} in {{site.data.keyword.cloud_notm}}](/docs/paver?topic=paver-understanding-credits).
+
 Free
-:   The Free plan is designed for individual exploration and learning. You receive a set number of credits per month at no cost. When credits are exhausted, {{site.data.keyword.paver}} enters read-only mode, meaning it can continue to provide information and guidance but can't act on your behalf until credits renew.
+:   The Free plan is designed for individual exploration and learning. You receive a set number of credits per month at no cost. When credits are exhausted, {{site.data.keyword.paver}} switches to support mode until your credits renew.
 
 Professional
-:   The Professional plan is designed for individual practitioners and teams who run regular cloud operations. When credits are exhausted, additional usage is billed on a pay-as-you-go basis per credit.
+:   The Professional plan is designed for individual practitioners and teams who run regular cloud operations. The plan has a set cost for a higher monthly allocation of credits. When credits are exhausted, {{site.data.keyword.paver}} keeps working, and additional credits are billed automatically to your {{site.data.keyword.cloud_notm}} account on a pay-as-you-go basis per credit.
 
-Credits reset at the start of each month.
+Credits reset at the beginning of each month.
 {: note}
 
+## What happens when the Free plan credits run out?
+{: #paver-plans-free-exhausted}
+
+When your Free plan credits are used up, {{site.data.keyword.paver}} switches to support mode until your next monthly allocation.
+
+In support mode, {{site.data.keyword.paver}} can carry out only read-only actions, with limited scope, and can help you open a support case. It can't make changes to your resources.
+{: note}
+
+To keep working without these limits, update to the Professional plan. For steps, see [Switching plans for {{site.data.keyword.paver}} in {{site.data.keyword.cloud_notm}}](/docs/paver?topic=paver-switch-plan).
+
+## Viewing pricing and plan details
+{: #paver-plans-pricing}
+
 For full details on pricing and included features per plan, go to the ![Help icon](../icons/help.svg "Help") **Help** menu > **Paver AI assistant**, and then click ![Settings](../icons/settings.svg "Settings icon") **Settings** > **All settings** > **Billing**.
-
-## Switching plans for {{site.data.keyword.paver}} in {{site.data.keyword.cloud_notm}}
-{: #switching-plans}
-
-You can switch from the Free plan to the Professional plan at any time. If you are reaching your limit while you are using the Free plan, you are alerted in the console that you're approaching your limit, and you can choose to upgrade then.
-
-1. From the console menu header. menu, click the **Help** icon ![Help icon](../icons/help.svg "Help") > **Paver AI assistant**.
-1. Click the **Settings** icon ![Settings](../icons/settings.svg "Settings icon"), and then click **All settings**.
-1. Go to **Billing**.
-1. Click **Update** to review the available plans and select the option that works best for you.
-1. Agree to the terms and conditions, and click **Confirm**.
