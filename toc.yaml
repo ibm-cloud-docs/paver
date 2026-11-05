@@ -25,11 +25,10 @@ toc:
           label: Understanding credits and plans
           topics:
           - topic: understanding-credits.md
-            navtitle: Understanding credits
           - topic: plans.md
             navtitle: Paver plans
           - topic: switch-plan.md
-            navtitle: Updating your plan
+            navtitle: Switching your plan
       - link:
           label: Managing safeguards and controls
           href: https://paver.ibm.com/docs/core-concepts/managing-risk-and-control
