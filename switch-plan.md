@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-11-05"
 
 keywords: paver plans, paver switch plan, paver update plan, paver upgrade, paver free plan, paver professional plan, paver billing
 
@@ -18,7 +18,7 @@ subcollection: paver
 Switch from the Free plan to the Professional plan for {{site.data.keyword.paver_full}} so that you can keep working when you reach your monthly credit limit.
 {: shortdesc}
 
-You can switch from the Free plan to the Professional plan at any time. If you're reaching your limit while you're using the Free plan, you're alerted in the console that you're approaching your limit, and you can choose to upgrade then. Similarly, when you exhaust your allowance in the CLI, you receive a `Quota exceeded` message. If you don't upgrade, {{site.data.keyword.paver}} switches to support mode. For more information, see [What happens when the Free plan credits run out?](/docs/paver?topic=paver-paver-plans#paver-plans-free-exhausted)
+You can switch from the Free plan to the Professional plan at any time. If you exhaust all of your credits while using the Free plan, you receive a `Quota exceeded` message. If you don't upgrade, {{site.data.keyword.paver}} switches to support mode until your credits refresh at the beginning of the next month. For more information, see [What happens when the Free plan credits run out?](/docs/paver?topic=paver-paver-plans#paver-plans-free-exhausted)
 
 To update your plan, complete the following steps:
 

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-11-05"
 
 keywords: paver credits, paver pricing, paver plans, paver usage, paver billing, paver tokens
 
@@ -12,13 +12,13 @@ subcollection: paver
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding how credits work in {{site.data.keyword.paver}} for {{site.data.keyword.cloud_notm}}
+# How credits work in {{site.data.keyword.paver}} for {{site.data.keyword.cloud_notm}}
 {: #paver-understanding-credits}
 
 Learn about how {{site.data.keyword.paver_full}} measures and bills usage in credits so you know what to expect when you're working with {{site.data.keyword.paver}}.
 {: shortdesc}
 
-Each request you give {{site.data.keyword.paver}}, such as investigating an issue, deploying an application, or reviewing your security settings, uses credits. The number of credits depends on the resources the request needs to complete the action.
+Each request that you give {{site.data.keyword.paver}}, such as investigating an issue, deploying an application, or reviewing your security settings, uses credits. The number of credits depends on the resources that the request needs to complete the action.
 
 Your plan sets how many credits you get each month, and the credits reset at the beginning of each month.
 
@@ -54,11 +54,11 @@ Data written
 ### Example scenarios of credit usage in {{site.data.keyword.paver}}
 {: #paver-credits-typical-usage}
 
-Credit use depends on how much {{site.data.keyword.paver}} reads, how long it works, and which tools handle the request. The following table gives examples to help you understand more about request types and the typical amount of credits used for each.
+Credit use depends on how much {{site.data.keyword.paver}} reads, how long it works, and which tools handle the request. The following table gives examples to help you understand more about request types and the typical number of credits used for each.
 
 | Request type | Example | Typical credit use |
 | ------------ | ------- | ------------------ |
-| Quick questions | A few short questions, such as which service suits a workload  or what command deploys an app | Less than 1 credit |
+| Quick questions | A few short questions, such as which service suits a workload or what command deploys an app | Less than 1 credit |
 | Account lookups | Listing the apps in your account and reviewing which ones can scale to zero | About 5 credits |
 | Security assessment | Reviewing IAM settings, checking for exposed resources, secrets, and logging gaps, and writing reports | About 75 credits |
 | Extended working session | A 45-minute session that covers an application's architecture, deployment, troubleshooting, cost, and hardening | About 250 credits |
