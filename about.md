@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-11-11"
 
 keywords: paver overview, what is paver, infrastructure operations, paver capabilities
 
@@ -12,13 +12,13 @@ subcollection: paver
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About {{site.data.keyword.paver_full_notm}} for {{site.data.keyword.cloud_notm}}
+# About {{site.data.keyword.paver_full_notm}}: Your AI agent for {{site.data.keyword.cloud_notm}} operations
 {: #paver-about}
 
-{{site.data.keyword.paver}} is a built-in agentic AI operator that helps you manage cloud operations such as deploying, operating, and troubleshooting your cloud account and resources through natural language. {{site.data.keyword.paver}} is available directly in the {{site.data.keyword.cloud}} console and through the {{site.data.keyword.paver_full_notm}} CLI, so you can work with your accounts, services, and infrastructure without switching between tools.
+{{site.data.keyword.paver_full}} is an AI agent for {{site.data.keyword.cloud}} that deploys, operates, and troubleshoots your cloud resources and infrastructure through natural language in the console or CLI.
 {: shortdesc}
 
-Rather than generating code for you to run elsewhere, {{site.data.keyword.paver}} acts on your behalf within {{site.data.keyword.cloud_notm}}. It runs commands and scripts in a secure sandbox workspace, reads your account context, reasons about what needs to happen, explains its plan, and actions approved changes against your live environment. {{site.data.keyword.paver}} is built for environments where reliability, governance, and accountability matter. It operates within your existing permissions and security policies and can't exceed your authorized access.
+As an AI agent, {{site.data.keyword.paver}} acts on your behalf within {{site.data.keyword.cloud_notm}} instead of only generating code for you to run elsewhere. It runs commands and scripts in a secure sandbox workspace, reads your account context, reasons about what needs to happen, explains its plan, and actions approved changes against your live environment. {{site.data.keyword.paver}} is built for environments where reliability, governance, and accountability matter. It operates within your existing permissions and security policies and can't exceed your authorized access.
 
 Your prompts, context, and operational data are never used to train foundation models.
 {: note}
