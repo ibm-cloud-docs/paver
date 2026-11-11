@@ -25,9 +25,12 @@ toc:
           label: Understanding credits and plans
           topics:
           - topic: understanding-credits.md
+            tag: staging
           - topic: plans.md
+            tag: staging
             navtitle: Paver plans
           - topic: switch-plan.md
+            tag: staging
             navtitle: Switching your plan
       - link:
           label: Managing safeguards and controls
