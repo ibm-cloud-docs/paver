@@ -23,17 +23,6 @@ toc:
       - topic: cli-install.md
       - topic: using-paver.md
         navtitle: Starting an interactive chat
-      - topicgroup:
-          label: Understanding credits and plans
-          topics:
-          - topic: understanding-credits.md
-            tag: staging
-          - topic: plans.md
-            tag: staging
-            navtitle: Paver plans
-          - topic: switch-plan.md
-            tag: staging
-            navtitle: Switching your plan
       - link:
           label: Managing safeguards and controls
           href: https://paver.ibm.com/docs/core-concepts/managing-risk-and-control
