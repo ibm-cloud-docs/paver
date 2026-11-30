@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-11-30"
 
 keywords: paver plans, paver pricing, paver free plan, paver professional plan, paver credits, paver tiers, paver support mode
 
@@ -32,7 +32,7 @@ Credits reset at the beginning of each month. For more information about how cre
 
 When your Free plan credits are used up, {{site.data.keyword.paver}} switches to support mode until your next monthly allocation. In support mode, {{site.data.keyword.paver}} can complete only read-only actions, with limited scope, and can help you open a support case. It can't make changes to your resources.
 
-To keep working without these limits, you can update to the Professional plan. For more information, see [Switching plans for {{site.data.keyword.paver}} in {{site.data.keyword.cloud_notm}}](/docs/paver?topic=paver-switch-plan).
+To keep working without these limits, you can update to the Professional plan. For more information, see [Switching plans for {{site.data.keyword.paver}} in {{site.data.keyword.cloud_notm}}](/docs/paver?topic=paver-paver-switch-plan).
 
 ## Viewing pricing and plan details
 {: #paver-plans-pricing}
