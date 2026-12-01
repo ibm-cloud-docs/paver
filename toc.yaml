@@ -15,14 +15,20 @@ toc:
         navtitle: Getting started
       - topic: about.md
         navtitle: About IBM Paver
-      - topic: plans.md
-        navtitle: Paver plans
   - navgroup:
       id: howto
       topics:
       - topic: cli-install.md
       - topic: using-paver.md
         navtitle: Starting an interactive chat
+      - topicgroup:
+          label: Understanding credits and plans
+          topics:
+          - topic: understanding-credits.md
+          - topic: plans.md
+            navtitle: Paver plans
+          - topic: switch-plan.md
+            navtitle: Switching your plan
       - link:
           label: Managing safeguards and controls
           href: https://paver.ibm.com/docs/core-concepts/managing-risk-and-control
