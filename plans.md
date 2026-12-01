@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-01"
 
 keywords: paver plans, paver pricing, paver free plan, paver professional plan, paver credits, paver tiers, paver support mode
 
@@ -27,12 +27,17 @@ Professional
 Credits reset at the beginning of each month. For more information about how credits are measured, see [Understanding credits for {{site.data.keyword.paver}} in {{site.data.keyword.cloud_notm}}](/docs/paver?topic=paver-understanding-credits).
 {: note}
 
-## What happens when the Free plan credits run out?
-{: #paver-plans-free-exhausted}
+## Support mode on the Free plan
+{: #paver-credits-support-mode}
 
-When your Free plan credits are used up, {{site.data.keyword.paver}} switches to support mode until your next monthly allocation. In support mode, {{site.data.keyword.paver}} can complete only read-only actions, with limited scope, and can help you open a support case. It can't make changes to your resources.
+When you use all of your monthly credits on the Free plan, {{site.data.keyword.paver}} switches to a support mode that is limited to working with {{site.data.keyword.cloud_notm}} Support. In support mode, you can ask {{site.data.keyword.paver}} to:
 
-To keep working without these limits, you can update to the Professional plan. For more information, see [Switching plans for {{site.data.keyword.paver}} in {{site.data.keyword.cloud_notm}}](/docs/paver?topic=paver-paver-switch-plan).
+* Open, view, or update a support case
+* Explain how to open a case or reach support by other channels
+* Tell you what information {{site.data.keyword.IBM_notm}} Support needs to investigate an issue
+
+Support mode doesn't handle other requests, such as troubleshooting, how-to questions, or completing cloud operations. For those requests, {{site.data.keyword.paver}} tells you that you reached your quota limit. To get more credits, [switch to the Professional plan](/docs/paver?topic=paver-paver-switch-plan) or wait until your credits reset at the beginning of the month.
+
 
 ## Viewing pricing and plan details
 {: #paver-plans-pricing}
