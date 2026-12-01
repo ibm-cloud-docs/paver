@@ -24,7 +24,7 @@ Free
 Professional
 :   The Professional plan is designed for individual practitioners and teams who run regular cloud operations. The plan has a set cost for a higher monthly allocation of credits. When credits are exhausted, {{site.data.keyword.paver}} keeps working, and additional credits are billed automatically to your {{site.data.keyword.cloud_notm}} account on a pay-as-you-go basis per credit.
 
-Credits reset at the beginning of each month. For more information about how credits are measured, see [Understanding credits for {{site.data.keyword.paver}} in {{site.data.keyword.cloud_notm}}](/docs/paver?topic=paver-understanding-credits).
+Credits reset at the beginning of each month. For more information about how credits are measured, see [Understanding credits for {{site.data.keyword.paver}} in {{site.data.keyword.cloud_notm}}](/docs/paver?topic=paver-paver-understanding-credits).
 {: note}
 
 ## Support mode on the Free plan
