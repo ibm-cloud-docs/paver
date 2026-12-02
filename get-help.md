@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-11-11"
 
 keywords: paver help, paver support, paver feedback, troubleshoot paver, paver issue, live agent
 
@@ -57,8 +57,8 @@ Depending on your type of issue and [support plan](/docs/support?topic=support-s
 
 To request a live agent from the conversation, use natural language. For example:
 
-- `I want to chat with a support agent`
-- `Connect me to a live agent`
+- I want to chat with a support agent
+- Connect me to a live agent
 
 ## Opening a support case
 {: #paver-support-case}
